@@ -1,0 +1,6 @@
+env/
+token.pickle
+download.log
+temp_downloads/
+__pycache__/
+*.pyc
